@@ -110,7 +110,7 @@ OptiPay integrates with **Locus payment infrastructure** to:
 
 ## 👨‍💻 Team
 
-- Your Name  
+- Masoomul Haque Choudhury 
 
 ---
 
